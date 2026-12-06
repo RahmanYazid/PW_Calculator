@@ -1,7 +1,9 @@
 # Pixel Worlds Calculator
 
-<a href="[https://pw-calculator.vercel.app](https://pw-calculator.vercel.app)" target="_blank" rel="noopener noreferrer">
-  <img src="[https://img.shields.io/badge/Live_Demo-pw--calculator.vercel.app-brightgreen?style=for-the-badge](https://img.shields.io/badge/Live_Demo-pw--calculator.vercel.app-brightgreen?style=for-the-badge)" alt="Live Demo">
+<a href="https://pw-calculator.vercel.app" target="_blank" rel="noopener noreferrer">
+
+<img src="https://img.shields.io/badge/Live_Demo-pw--calculator.vercel.app-brightgreen?style=for-the-badge" alt="Live Demo">
+
 </a>
 
 A lightweight web utility created for the community to estimate fishing efficiency and profit margins using user-provided inputs. Built as a front-end development project.
