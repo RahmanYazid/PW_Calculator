@@ -315,9 +315,9 @@ body {
 }
 .site-footer p {
   font-family: "Press Start 2P", monospace;
-  font-size: 8px;
+  font-size: 7px;
   color: var(--text-dim);
-  letter-spacing: 1px;
+  letter-spacing: 0.5px;
   padding: 10px 0;
 }
 @media (max-width: 768px) {
